@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "lichkingmod",
+	"version": "${version}",
+	"name": "lichkingmod",
+	"description": "More Bosses for people to fight",
+	"authors": [
+		"Lichking136"
+	],
+	"contact": {
+		"homepage": "https://lichking136.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/lichkingmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.lichking136.lichkingmod.Lichkingmod"
+		],
+		"fabric-datagen": [
+			"net.lichking136.lichkingmod.LichkingmodDataGenerator"
+		],
+      "client": [
+        "net.lichking136.lichkingmod.LichkingmodClient"
+      ]
+	},
+	"mixins": [
+		"lichkingmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
